@@ -17,8 +17,27 @@ header h1 {
     margin: 0;
 }
 
+#descubra {
+    font-weight: bold;
+    font-size: 20px;
+    margin-right: 80px;
+}
+
+#historia {
+    font-weight: bold;
+    font-size: 20px;
+    margin-right: 80px;
+}
+
+.obra {
+    margin-left: 90px;
+    margin-right:280px;
+    font-size: 50px;
+    font-family: 'Georgia', serif;
+}
+
 img {
-    width: 120px;
+    width: 150px;
     height: auto;
     display: inline-block;
     vertical-align: middle;
@@ -47,6 +66,7 @@ main {
     padding: 30px;
     border-radius: 10px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    border-top: solid #3bcc53;
 }
 
 h2 {
