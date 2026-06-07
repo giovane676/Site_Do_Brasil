@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copa do Mundo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <img id="cbf" src="./img/CBF.png" alt="Cbf">
+        <h1 id="obra" class="obra">O Brasil</h1>
+
+        <nav>
+            <a id="descubra" href="">Descubra</a>
+            <a id="historia" href="pagina2.html">História</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="principal">
+            <h2>Descubra o Campeão</h2>
+            <p class="cdm"> Da Copa do Mundo</p>
+
+            <p>
+                Clique no botão para revelar o campeão da Copa.
+            </p>
+
+            <button onclick="campeao()">
+                Descobrir Campeão
+            </button>
+
+            <div id="resultado"></div>
+        </section>
+    </main>
+
+    <footer>
+      <p> © 2026 Copa do Mundo.</p>
+      <p>Feito por Giovane</p>
+    </footer>
+
+
+    <script>
+     function campeao() {
+        document.getElementById("resultado").innerHTML = `
+         Brasil é o campeão da Copa
+         <img src="./img/Brasil.gif" alt="Bola do Brasil" class="bola-resultado">
+      `;
+  }
+  </script>
+
+</body>
+
+</html>
